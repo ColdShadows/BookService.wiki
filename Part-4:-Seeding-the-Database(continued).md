@@ -1,6 +1,6 @@
 Q1. Describe how you display SQL queries in the debug console.
 
-A.
+A. To show the SQL queries in the debug console, you type this in the DBContext: "this.Database.Log = s => System.Diagnostics.Debug.WriteLine(s);".
 
 Q2. What method controls if related entities are loaded?
 
