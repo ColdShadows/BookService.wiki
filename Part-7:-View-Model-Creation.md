@@ -4,7 +4,7 @@ A. The "data-bind" attribute creates a binding from the HTML to the view model.
 
 Q2. What attribute creates a list of elements?
 
-A. The line <!-- <ul class="list-unstyled" data-bind="foreach: books"> --> in our code is what created the list of elements. It loops through each book and binds them into the list.
+A. The line <!-- <ul class="list-unstyled" data-bind="foreach: books"> //--> in our code is what created the list of elements. It loops through each book and binds them into the list.
 
 Q3. What URL does the JavaScript use to load the data from the server? What method is called in your server code?
 
